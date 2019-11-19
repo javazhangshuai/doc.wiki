@@ -11,3 +11,8 @@
 * https://blog.csdn.net/taurance/article/details/51454579
 * https://www.jianshu.com/p/4b65ea5803e7
 * https://cloud.tencent.com/developer/article/1026227
+
+## 百度云
+https://console.bce.baidu.com/bcc/#/bcc/instance/list
+root
+Henryzhang$0913
