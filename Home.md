@@ -16,3 +16,7 @@
 https://console.bce.baidu.com/bcc/#/bcc/instance/list
 root
 Henryzhang$0913
+
+
+## xxl-job教程
+https://www.cnblogs.com/ysocean/p/10541151.html#_label0
